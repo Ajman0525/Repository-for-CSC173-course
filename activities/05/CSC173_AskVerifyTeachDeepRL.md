@@ -60,13 +60,11 @@ If one partner finishes a station early, they may start writing the teach-back. 
 
 Each partner answers alone, then compare.
 
-**W1.** In supervised learning someone gives you the right answer. What does a reinforcement learning agent get instead?
-*Answer:* Reinforcement learning, from the word itself, is about reinforcing a knowledge to an agent, wherein it will try to figure out how the system works by interacting with its environment. Each next action of an agent is based on its observed states, which can lead to it having various approaches. In simpler terms, reinforcement learning is a type of machine learning that takes a trial and error approach. 
 
-**W2.** An agent can get +2 now or +10 nine steps later. Guess the discount factor γ at which it stops waiting for the +10: γ ≈ ____
-*Answer:* 
 
-**W3.** In a 3×3 grid where every move has a 10% chance to slip, would you rather walk next to a cliff or take a longer path through the middle? Why?
+
+
+
 
 ---
 
@@ -95,20 +93,29 @@ Your own prompt: for example, ask why the reward for action Aₜ is written **R�
 **Explore (no AI)**
 
 - **B1.** Slide 11: with the **deterministic** policy, sample 100 actions. Then switch to **stochastic** with π(Right∣s₅) = 0.7 and sample 100 **twice**. Record the counts each time.
+    - *Answer:*  In a deterministic policy, the action of an agent always led to right, because of the deterministic nature of the said policy. However, the stochastic policy showed that when the π(Right∣s₅) is set to 0.7, the 1st trial showed that 74 samples went right, and 26 samples went up. On the 2nd trial, 70 samples went right, and then the rest of the 30 samples went up. 
+
 - **B2.** Slide 11: set π(Right∣s₅) to 0.5, then to 1.0. What happens to the arrows on the grid?
+     - *Answer:* Instead of the agent having two possible directions when π(Right∣s₅) = 0.5, it will merge into one arrow after setting the value of π(Right∣s₅) to 1. 
+
 - **B3.** Slide 12: in the maze picture, every step costs −1. What is the value of the cell right next to the trophy? Of the cell where the agent starts? What does a value of −8 mean in steps?
+    - *Answer:* The cell value next to the trophy is -1, while the value of the cell where the agent starts is -7. This serves as a value function that helps the agent learn whether the steps it takes result in a lower loss (better) or a higher loss (worse). Therefore, if a cell has a value of -8, the agent will recognize this and try to find a better-valued cell to move to.
 
 **Ask**
 
 > Here is a slide from my lecture: “[paste slide 12 text about V and Q]”. Explain the difference between Vπ(s) and Qπ(s, a) with a small grid example. Then explain why an agent with Q can choose actions without knowing the environment’s transition probabilities, but an agent with only V cannot.
+- *Answer from Gemini:* In a video game maze, $V^\pi(s)$ is your "spot score" that tells you how good it is just to stand on a specific tile under your usual habits, whereas $Q^\pi(s, a)$ is your "move score" that tells you how good it is to stand on that tile and press a specific button right now before resuming your usual habits. For example, standing on the intersection square labeled $-6$ gives you an overall spot score of $V^\pi(s) = -6$, while pressing Right toward the trophy gives you a move score of $Q^\pi(s, \text{Right}) = -6$ and pressing Down into the dead end gives you a worse move score of $Q^\pi(s, \text{Down}) = -8$. Because $Q$ acts like having sticky notes taped directly onto your controller buttons that already account for what happens after each press, an agent with $Q$ can simply pick the button with the highest score without knowing the game's rulebook or transition probabilities. In contrast, an agent with only $V$ only sees scores written on the floor tiles, meaning it cannot choose which button to press unless it knows the environment's transition probabilities to connect each button to the next tile it will land on.
 
 > If π(Right∣s₅) = 0.7 and π(Up∣s₅) = 0.3, and the agent samples 100 actions, how many will be Right?
+- *Answer from Gemini:* The agent is expected to choose Right 70 times ($100 \times 0.7 = 70$). Because this is a stochastic policy, $70$ represents the theoretical average—in an actual run of 100 samples, the exact count will hover around $70$ (such as $68$, $70$, or $73$) due to random sampling variance.
 
-Your own prompt: for example, ask whether the robot on slide 5 is model-based or model-free, and what it would need to become model-based (slide 13).
+> Considering the maze shown in the slide, in a case where the starting point is in the middle of the maze instead of the normal starting point outside the maze, what difference does it make, and which approach is better: state-value or action-value?
+
+- *Answer from Gemini:* Starting in the middle of the maze instead of outside at the normal entrance does not change the underlying value numbers of the grid tiles, because $V^\pi(s)$ and $Q^\pi(s, a)$ depend strictly on where the agent is right now rather than where it started previously. However, dropping the agent directly into the center changes its immediate experience by surrounding it with multiple open paths at once—some leading toward the trophy and others into dead ends—rather than funneling it down a single entrance corridor. This forces immediate multi-directional decision-making and exposes the agent to central branches right away, though tiles behind the starting point may be visited less frequently unless the policy actively explores backward.   Between the two approaches, the Action-Value ($Q^\pi(s, a)$) approach is better in almost every practical scenario, especially when dropped into an intersection with immediate choices. Because $Q$ directly scores each state-action pair, the agent can immediately compare the values of pressing Right, Left, Up, or Down from that middle square and pick the highest-scoring button without needing a blueprint of the maze or knowing its transition probabilities. In contrast, a State-Value ($V^\pi(s)$) approach only scores the floor tiles themselves, making it equally effective only if the agent already possesses a complete map of the maze's layout and movement rules to perform a one-step lookahead and figure out which button leads to which neighboring tile. 
 
 **Verify:** compare the AI’s “how many will be Right?” answer with your counts from B1. Does the AI say *exactly* 70, or *about* 70? Which is correct, and why? Check its model-based/model-free answer against slide 13’s definitions.
-
----
+- *Answer:* Gemini clearly stated that its answer is only a theoretical average, not a definitive one. It even said the ranges of the sample counts that went to `right`. Although, my run had different values, it still considered the randomness nature of the stochastic policy, which will make every run different. 
+--- 
 
 ## Station C. Grid World by hand (slides 15–20)
 
