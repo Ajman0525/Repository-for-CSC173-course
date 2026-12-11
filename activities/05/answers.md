@@ -20,7 +20,7 @@ Pair number: ·  Partner 1: Yusuf Ali Macalangan, 2022-0138, Claude ·  Partner 
         - *Answer:* Y would be approximately 1 
         
     - **W3.** In a 3×3 grid where every move has a 10% chance to slip, would you rather walk next to a cliff or take a longer path through the middle? Why?
-        - *Answer:* I would not take the 10% chance of slipping of even though it seems lower. I would preferrable go to the longer path which ensures my safety. 
+        - *Answer:* I would not take the 10% chance of slipping off a cliff even though it seems lower. I would preferrable go to the longer path which ensures my safety. 
 
 ## Station A (Partner 1)
 **Explore:** 
