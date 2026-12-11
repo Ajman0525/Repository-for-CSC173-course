@@ -154,7 +154,7 @@ Your own prompt: for example, ask why the slide 18 example says “V(s9) = 10”
 
 > How many different 84×84 grayscale images are there if each pixel has 256 levels? Give the answer as a power of 10 and show how you got it.
 
-Your own prompt: for example, ask which algorithm from slide 27 you would choose to teach a robot arm to reach for a cup, and why.
+> What algorithm is best for determining the depth of a specific object so that a robot can reach it?
 
 **Verify:** compare the AI’s power of 10 with slide 23. Check the AI’s algorithm explanations against the *Key Advantage* and *Key Disadvantage* columns on slide 26. Does its robot-arm recommendation match the *Use Case* column on slide 27?
 

@@ -45,10 +45,13 @@ Quiz question for Partner 2 (answer at the bottom of this file): What would the 
 
 **Verify** 
 - Compare the AI’s “how many will be Right?” answer with your counts from B1. Does the AI say *exactly* 70, or *about* 70? Which is correct, and why? 
-    - *Answer:* ❌The AI was not able to predict the stochastic run with 100 samples in which it predicted 70 to 30 compared to the actual 74 & 26 to the first trial, and 78 and 22 on the second trial. The second run with 800 samples was wrong as well. Its answer were close but still were not able to get the exact number. 
+    - *Answer:* ✅The AI was not able to predict the stochastic run with 100 samples in which it predicted 70 to 30 compared to the actual 74 & 26 to the first trial, and 78 and 22 on the second trial. However it stated that due to the non-deterministic nature of the stochastic policy, it would go around the values such as $68$, $70$, or $73$
 
 - Check its model-based/model-free answer against slide 13’s definitions.
-    - *Answer:* ❓ The AI was able to provide clear definition of the models. However, it lacked the mathematical notations used to represent those RL models. 
+    - *Answer:* ✅ The AI was able to provide clear definition of the models.
+
+- Considering the maze shown in the slide, in a case where the starting point is in the middle of the maze instead of the normal starting point outside the maze, what difference does it make, and which approach is better: state-value or action-value?
+    - *Answer:* ✅ The AI was able to explain the scenario while still using the maze illustration from the slide. 
 
 **Summary**
 - Deterministic policies always pick one fixed action, while stochastic policies split probabilities across options—causing actual runs to hover around the expected average (e.g., 74 and 70 instead of strictly 70) due to randomness.
@@ -94,14 +97,56 @@ Quiz question for Partner 2 (answer at the bottom of this file): what is the val
 - **D4.** Slide 27: highlight Actor-Critic. Which algorithms light up?
     - *Answer:* The `PPO`, `DDPG`, and `SAC` algorithms lit up together under Actor-Critic. 
 
+**Verify** 
+- Explain in simple terms (1) why value-based methods like DQN are restricted to discrete actions, (2) what experience replay and target networks do in DQN, and (3) why REINFORCE has high variance. Keep each answer under 80 words.AZ
+    - *Answer:* ✅The answer is correct because it aligns directly with the lecture tables, which note that value-based methods use $\arg\max Q$ over discrete outputs, DQN stabilizes training with Experience Replay and Target Networks, and REINFORCE has high variance from full episodic returns ($G_t$)—while accurately explaining the underlying RL mechanics that infinite continuous actions cannot be enumerated, replay buffers and target networks prevent correlated data and shifting targets, and Monte Carlo returns accumulate stochastic noise.
+
+- How many different 84×84 grayscale images are there if each pixel has 256 levels? Give the answer as a power of 10 and show how you got it.
+    - *Answer:* ✅The answer was correct and the AI showed a step-by-step solution on how the answer was derived.
+
+- What ensures a robotic arm from moving to the right direction based on the tables provided?
+    - *Answer:* ✅The answer correctly used the tables from the slide provided while also explaining why a certain frameworks is best for moving a robotic arm to the right path. 
+
+
+**Summary**
+- While simple games can use a small table of move scores (which can even end in a tie), real-world screens like an $84 \times 84$ image have more possible combinations than atoms in the universe. So we use neural networks to guess good moves instead of memorizing every screen.
+
+- Instead of scoring every possible choice, Policy-Based methods like REINFORCE train a network to directly pick the odds of each move, which works great for smooth, continuous actions even though learning from the final score of a long game makes training unpredictable.
+
+- Actor-Critic algorithms like PPO, DDPG, and SAC combine the best of both worlds by pairing a "player" network that picks the moves with a "coach" network that scores them, creating the steady teamwork needed to control real-world robots.
+
+**Quiz question for Partner 2 (answer at the bottom of this file):**
+- How is Q-Value network updated?
+
+
 ## Teach-backs
 For each station: the claim the listener checked, slide, ✅/❌, listener's initials; the quiz answer and whether it was right.
 
 ## Catch the AI
-Prompt: · What the AI said: · Why it's wrong (slide and numbers):
+| Your prompt | What the AI said | Why it’s wrong (slide + numbers) |
+|---|---|---|
+|In the same Grid World, s₆ becomes a cliff: entering it gives −10 and the episode ends. Explain why the best action in s₃ changes from Down to Left. |One-step check (all V = 0, same slip rule as before, so from s₃ the 0.1 goes to the other real neighbour): Down: 0.9 × (−10) + 0.1 × (0 + 0.9·0) = −9.0 Left: 0.9 × (0 + 0.9·0) + 0.1 × (−10) = −1.0 Up or Right (off the grid): 0.9 × (−1) + 0.05 × 0 + 0.05 × (−10) = −1.4 Left already wins after one step. | On slide 19, the value of q(s3, left) is -8.370 but the AI gave me a value of -9.00 |
 
 ## Exit ticket (each partner alone, no AI)
-Partner 1: E1 … E2 … E3 … E4 …
-Partner 2: E1 … E2 … E3 … E4 …
+Partner 1: 
+- E1 State, Action, Reward, and Transition Probabilities. And the agent's only learning signal is the reward.
+- E2 γ³ × 10 = 0.729 × 10 = 7.29 and γ³ × 10 = 0.729 × 8 = 5.832 which means +10 is worth more.
+- E3 The expected value of the safer and longer route is higher than the shortest route.
+- E4 Because there are far too many possible screen states to store in a table, a neural network is used to approximate Q (or π) and generalize to unseen states.
+
+
+Partner 2: 
+- E1: The four things in the agent-environment loop are State, Action, Reward, and Next State (or Transition Probabilities), and the reward is the agent's only learning signal.
+- E2: With $\gamma = 0.9$, a $+10$ reward three steps from now is worth $0.9^3 \times 10 = 0.729 \times 10 = 7.29$, which is worth less than $+8$ right now ($7.29 < 8$)
+- E3: In a slippery Grid World, the agent avoids walking past the cliff because random slips can push it off the edge into a large negative penalty, making the longer safe route yield a higher expected value than the shorter path.
+- E4: We cannot store a Q-table for an Atari game played from raw pixels because $84 \times 84$ frames produce far too many possible screen states ($256^{7,056}$) to fit in a table, so a Deep Neural Network replaces it to approximate the Q-values and generalize to unseen states.   
+
 
 ## Quiz answers
+Quiz questions for Partner 2: 
+- What would the reward value for R5 on slide 6?
+    - *Answer:* The simulation showed that the $R_5$ value was +10.
+
+- What is the value for q(s3, left) with the cliff on s6 (click s₃) on slide 19?
+    - *Answer:* The answer is $4.666$.
+
