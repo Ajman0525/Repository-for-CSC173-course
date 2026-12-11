@@ -1,0 +1,14 @@
+# AI logs
+## Partner 1 (tool: Claude)
+| # | Station | Prompt | Answer in 1–2 lines | ✅ / ❌ / ❓ |
+|---|---|---|---|---|
+|1|A|I am a computer science student. Here is a slide from my lecture: “Markov Decision Process (MDP) An MDP is the mathematical framework for RL. It formalizes the interaction between an agent and its environment. It assumes the Markov Property: “The future state of a system depends only on the current state and action, not on the entire history of past states and actions.”The ultimate goal of an agent is to maximize the total future reward, the Return Gt Gt = Rt+1 + γRt+2 + γ²Rt+3 + ⋯ = ∞Σk=0 γkRt+k+1 Where, Discount Factor (γ) ∈ [0,1]. When close to 1, future rewards matter more making agent “far-sighted” focusing on long-term reward. When close to 0, focus is on immediate reward making agent “short-sighted”.”. Explain the Markov property with one example where it holds and one where it does not. Then explain the discount factor γ using one everyday analogy. Keep it under 200 words.|Markov property: the next state depends only on the current state and action. How you got to the current state doesn't matter.|✅|
+|2|A|On my slide 6 the rewards in one episode were R₁ = 0, R₂ = +1, R₃ = +5, R₄ = 0, R₅ = +10. Compute the return G₀ with γ = 0.9 using Gₜ = Rₜ₊₁ + γRₜ₊₂ + γ²Rₜ₊₃ + ⋯. Show every term.|G₀ = 11.511 G₀ = 0 + 0.9 + 4.05 + 0 + 6.561 = 11.511|✅|
+|3|A|How is it similar or different from trial and error?|RL is basically trial and error made systematic. The MDP framework and the return Gₜ are what turn it into something an agent can learn from.|✅|
+|4|C|Grid World: 3×3 grid, states s₁ to s₉ in rows (s₁ s₂ s₃ / s₄ s₅ s₆ / s₇ s₈ s₉). s₉ is the goal: entering it gives +10 and the episode ends. Moving off the grid gives −1 and the agent stays. Other moves give 0. Each action goes as intended with probability 0.9; the other 0.1 is shared equally among the other neighbouring squares. γ = 0.9, and all V values are currently 0. Compute Q(s₈, a) for a = Right, Up, Left and Down. Show every term.|Answer: Q(s₈, Right) = 9.0, Q(s₈, Up) = 0.5, Q(s₈, Left) = 0.5 and Q(s₈, Down) ≈ −0.567. Right is best.|✅|
+|5|C|In the same Grid World, s₆ becomes a cliff: entering it gives −10 and the episode ends. Explain why the best action in s₃ changes from Down to Left.|Down used to be best because it was the shortest route to the goal. Now that shortest route runs straight through the cliff.|❌|
+|6|C|Why the slide 18 example says “V(s9) = 10” but uses 0.0 for s₉’s future value?|The +10 is a reward, not a value. You collect it on the transition into s₉, so it appears as the R in R + γV(s′). That's exactly what we did for Q(s₈, Right): 0.9 × (10 + 0.9·0).|✅|
+
+## Partner 2 (tool: …)
+| # | Station | Prompt | Answer in 1–2 lines | ✅ / ❌ / ❓ |
+|---|---|---|---|---|
