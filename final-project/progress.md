@@ -1,7 +1,7 @@
 # CSC173 Deep Computer Vision Project Progress Report
-**Student:** [Your Name], [ID]  
-**Date:** [Progress Submission Date]  
-**Repository:** [https://github.com/yourusername/CSC173-DeepCV-YourLastName](https://github.com/yourusername/CSC173-DeepCV-YourLastName)  
+**Student:** [Ajman Mocsana], [2022-1014]  
+**Date:** [December 13, 2026]  
+**Repository:** [Ajman0525](https://github.com/Ajman0525/Repository-for-CSC173-course/tree/main/final-project)  
 
 
 ## 📊 Current Status
