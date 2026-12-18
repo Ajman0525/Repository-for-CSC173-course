@@ -157,7 +157,7 @@ final-project/
 ├── progress.md
 ├── README.md
 ├── additives_db.json
-├── *.ipynb
+├── Ingredient_Checker.ipynb
 └── images/
     ├── dataset_sample.png
     ├── loss_curve.png
@@ -165,9 +165,7 @@ final-project/
     ├── trocr_training_curve.png
     ├── pipeline_demo_sample.png
     ├── Tuna_v2.jpg
-    ├── Noodles_v2.jpg
-    ├── Soy_saucev2.jpg
-    ├── Energen_v2.jpg
+    ├── Noodles_v2.webp
     └── Kopiko_v2.webp
 ```
 

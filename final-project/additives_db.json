@@ -1,0 +1,1166 @@
+[
+  {
+    "code": "ALCOHOL",
+    "name": "Alcohol / Ethanol Flavor Carrier",
+    "functional_class": "Solvent/Flavor",
+    "category": "pork_risk",
+    "pork_status": "HIGH RISK (Check Halal Status)",
+    "pork_level": "HIGH_RISK",
+    "allergen": "None",
+    "notes": "Sometimes used as carrier for vanilla/flavor extracts.",
+    "aliases": [
+      "alcohol",
+      "ethanol",
+      "mirin",
+      "rum",
+      "wine"
+    ]
+  },
+  {
+    "code": "ALG_CELERY",
+    "name": "Celery",
+    "functional_class": "Allergen",
+    "category": "allergen",
+    "pork_status": "SAFE",
+    "pork_level": "SAFE",
+    "allergen": "CELERY",
+    "notes": "Major regulated allergen in EU/UK/international labeling standards.",
+    "aliases": [
+      "celeriac",
+      "celery"
+    ]
+  },
+  {
+    "code": "ALG_EGG",
+    "name": "Egg Derivatives",
+    "functional_class": "Allergen",
+    "category": "allergen",
+    "pork_status": "SAFE",
+    "pork_level": "SAFE",
+    "allergen": "EGGS",
+    "notes": "Major food allergen.",
+    "aliases": [
+      "albumen",
+      "albumin",
+      "egg",
+      "eggs",
+      "lysozyme",
+      "mayonnaise"
+    ]
+  },
+  {
+    "code": "ALG_FISH",
+    "name": "Fish / Shellfish",
+    "functional_class": "Allergen",
+    "category": "allergen",
+    "pork_status": "SAFE",
+    "pork_level": "SAFE",
+    "allergen": "FISH / SHELLFISH",
+    "notes": "Major seafood allergen.",
+    "aliases": [
+      "anchovies",
+      "anchovy",
+      "clam",
+      "clams",
+      "crab",
+      "crustacean",
+      "crustaceans",
+      "cuttlefish",
+      "fish",
+      "lobster",
+      "molluscs",
+      "mollusk",
+      "mollusks",
+      "mussel",
+      "mussels",
+      "octopus",
+      "oyster",
+      "oysters",
+      "prawn",
+      "prawns",
+      "salmon",
+      "scallop",
+      "scallops",
+      "shellfish",
+      "shrimp",
+      "shrimps",
+      "squid",
+      "tuna"
+    ]
+  },
+  {
+    "code": "ALG_MILK",
+    "name": "Milk / Dairy Derivatives",
+    "functional_class": "Allergen",
+    "category": "allergen",
+    "pork_status": "SAFE",
+    "pork_level": "SAFE",
+    "allergen": "MILK / DAIRY",
+    "notes": "Includes hidden dairy like sodium caseinate in non-dairy creamers.",
+    "aliases": [
+      "butter",
+      "buttermilk",
+      "casein",
+      "caseinate",
+      "cheese",
+      "cream",
+      "lactose",
+      "milk",
+      "milkfat",
+      "skimmed milk",
+      "sodium caseinate",
+      "whey",
+      "whey powder"
+    ]
+  },
+  {
+    "code": "ALG_PEANUT",
+    "name": "Peanuts / Groundnut",
+    "functional_class": "Allergen",
+    "category": "allergen",
+    "pork_status": "SAFE",
+    "pork_level": "SAFE",
+    "allergen": "PEANUTS",
+    "notes": "Severe allergen risk.",
+    "aliases": [
+      "groundnut",
+      "groundnuts",
+      "peanut",
+      "peanuts"
+    ]
+  },
+  {
+    "code": "ALG_SESAME",
+    "name": "Sesame",
+    "functional_class": "Allergen",
+    "category": "allergen",
+    "pork_status": "SAFE",
+    "pork_level": "SAFE",
+    "allergen": "SESAME",
+    "notes": "Regulated allergen.",
+    "aliases": [
+      "sesame",
+      "tahini"
+    ]
+  },
+  {
+    "code": "ALG_SOY",
+    "name": "Soy / Soybean",
+    "functional_class": "Allergen",
+    "category": "allergen",
+    "pork_status": "SAFE",
+    "pork_level": "SAFE",
+    "allergen": "SOY",
+    "notes": "Major food allergen.",
+    "aliases": [
+      "hydrolyzed soy",
+      "soy",
+      "soy protein",
+      "soya",
+      "soyabean",
+      "soyabeans",
+      "soybean",
+      "soybeans",
+      "tofu"
+    ]
+  },
+  {
+    "code": "ALG_SULFITES",
+    "name": "Sulfites / Sulphites",
+    "functional_class": "Allergen",
+    "category": "allergen",
+    "pork_status": "SAFE",
+    "pork_level": "SAFE",
+    "allergen": "SULFITES",
+    "notes": "Regulated sulfite allergen (declared on labels as sulfites/sulphites).",
+    "aliases": [
+      "metabisulfite",
+      "potassium metabisulfite",
+      "sodium metabisulfite",
+      "sulfite",
+      "sulfites",
+      "sulphite",
+      "sulphites"
+    ]
+  },
+  {
+    "code": "ALG_TREENUT",
+    "name": "Tree Nuts",
+    "functional_class": "Allergen",
+    "category": "allergen",
+    "pork_status": "SAFE",
+    "pork_level": "SAFE",
+    "allergen": "TREE NUTS",
+    "notes": "Severe allergen risk.",
+    "aliases": [
+      "almond",
+      "almonds",
+      "cashew",
+      "cashews",
+      "hazelnut",
+      "hazelnuts",
+      "macadamia",
+      "macadamias",
+      "pecan",
+      "pecans",
+      "pistachio",
+      "pistachios",
+      "walnut",
+      "walnuts"
+    ]
+  },
+  {
+    "code": "ALG_WHEAT",
+    "name": "Wheat / Gluten",
+    "functional_class": "Allergen",
+    "category": "allergen",
+    "pork_status": "SAFE",
+    "pork_level": "SAFE",
+    "allergen": "WHEAT / GLUTEN",
+    "notes": "Major cereal allergen (contains gluten).",
+    "aliases": [
+      "barley",
+      "gluten",
+      "glutens",
+      "malt extract",
+      "rye",
+      "semolina",
+      "wheat",
+      "wheat flour",
+      "wheats"
+    ]
+  },
+  {
+    "code": "E100",
+    "name": "Curcumin / Turmeric",
+    "functional_class": "Color",
+    "category": "additive",
+    "pork_status": "SAFE",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Plant-derived yellow pigment from turmeric.",
+    "aliases": [
+      "curcumin",
+      "e100",
+      "ins100"
+    ]
+  },
+  {
+    "code": "E102",
+    "name": "Tartrazine",
+    "functional_class": "Color",
+    "category": "additive",
+    "pork_status": "SAFE",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Synthetic yellow dye (check sensitivity in children).",
+    "aliases": [
+      "e102",
+      "ins102",
+      "tartrazine"
+    ]
+  },
+  {
+    "code": "E110",
+    "name": "Sunset Yellow FCF",
+    "functional_class": "Color",
+    "category": "additive",
+    "pork_status": "SAFE",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Synthetic orange-yellow food dye.",
+    "aliases": [
+      "e110",
+      "ins110",
+      "sunset yellow"
+    ]
+  },
+  {
+    "code": "E120",
+    "name": "Carmine / Cochineal",
+    "functional_class": "Color",
+    "category": "additive",
+    "pork_status": "HARAM / Non-Vegetarian (Insect-Derived)",
+    "pork_level": "HIGH_RISK",
+    "allergen": "None",
+    "notes": "Extracted from crushed cochineal insects; widely considered non-halal.",
+    "aliases": [
+      "carmine",
+      "ci 75470",
+      "cochineal",
+      "e120",
+      "ins120"
+    ]
+  },
+  {
+    "code": "E129",
+    "name": "Allura Red AC",
+    "functional_class": "Color",
+    "category": "additive",
+    "pork_status": "SAFE",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Synthetic red azo dye.",
+    "aliases": [
+      "allura red",
+      "e129",
+      "ins129"
+    ]
+  },
+  {
+    "code": "E150a",
+    "name": "Plain Caramel",
+    "functional_class": "Color",
+    "category": "additive",
+    "pork_status": "SAFE (Plant/Sugar)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Heat-treated carbohydrate coloring.",
+    "aliases": [
+      "e150a",
+      "ins150a",
+      "plain caramel"
+    ]
+  },
+  {
+    "code": "E150d",
+    "name": "Sulfite Ammonia Caramel",
+    "functional_class": "Color",
+    "category": "additive",
+    "pork_status": "SAFE (Synthetic/Plant)",
+    "pork_level": "SAFE",
+    "allergen": "SULFITES",
+    "notes": "Common dark coloring in 3-in-1 coffee & cola; contains sulfites.",
+    "aliases": [
+      "caramel iv",
+      "e150d",
+      "ins150d",
+      "sulfite ammonia caramel"
+    ]
+  },
+  {
+    "code": "E160a",
+    "name": "Beta-Carotene",
+    "functional_class": "Color",
+    "category": "additive",
+    "pork_status": "CAUTION (Verify Carrier Gelatin)",
+    "pork_level": "CAUTION",
+    "allergen": "None",
+    "notes": "Often plant/synthetic, but micro-encapsulated forms may use gelatin.",
+    "aliases": [
+      "beta carotene",
+      "e160a",
+      "ins160a"
+    ]
+  },
+  {
+    "code": "E202",
+    "name": "Potassium Sorbate",
+    "functional_class": "Preservative",
+    "category": "additive",
+    "pork_status": "SAFE (Synthetic)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Synthetic mold/yeast inhibitor.",
+    "aliases": [
+      "e202",
+      "ins202",
+      "potassium sorbate"
+    ]
+  },
+  {
+    "code": "E211",
+    "name": "Sodium Benzoate",
+    "functional_class": "Preservative",
+    "category": "additive",
+    "pork_status": "SAFE (Synthetic)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Synthetic preservative in acidic beverages and sauces.",
+    "aliases": [
+      "e211",
+      "ins211",
+      "sodium benzoate"
+    ]
+  },
+  {
+    "code": "E220",
+    "name": "Sulfur Dioxide",
+    "functional_class": "Preservative",
+    "category": "additive",
+    "pork_status": "SAFE (Synthetic)",
+    "pork_level": "SAFE",
+    "allergen": "SULFITES",
+    "notes": "Preservative/antioxidant; regulated sulfite allergen.",
+    "aliases": [
+      "e220",
+      "ins220",
+      "sulfur dioxide",
+      "sulphur dioxide"
+    ]
+  },
+  {
+    "code": "E250",
+    "name": "Sodium Nitrite",
+    "functional_class": "Preservative",
+    "category": "additive",
+    "pork_status": "SAFE (Synthetic Mineral)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Curing salt (note: verify meat source if in cured products).",
+    "aliases": [
+      "e250",
+      "ins250",
+      "sodium nitrite"
+    ]
+  },
+  {
+    "code": "E270",
+    "name": "Lactic Acid",
+    "functional_class": "Acidity Regulator",
+    "category": "additive",
+    "pork_status": "SAFE (Usually Fermentation)",
+    "pork_level": "SAFE",
+    "allergen": "MILK / DAIRY (if whey-derived)",
+    "notes": "Usually bacterial fermentation; occasionally milk/whey-derived.",
+    "aliases": [
+      "e270",
+      "ins270",
+      "lactic acid"
+    ]
+  },
+  {
+    "code": "E300",
+    "name": "Ascorbic Acid (Vitamin C)",
+    "functional_class": "Antioxidant",
+    "category": "additive",
+    "pork_status": "SAFE (Synthetic/Plant)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Antioxidant and vitamin C additive.",
+    "aliases": [
+      "ascorbic acid",
+      "e300",
+      "ins300"
+    ]
+  },
+  {
+    "code": "E319",
+    "name": "TBHQ",
+    "functional_class": "Antioxidant",
+    "category": "additive",
+    "pork_status": "SAFE (Synthetic)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Oil preservative used in fried snacks and instant noodles.",
+    "aliases": [
+      "e319",
+      "ins319",
+      "tbhq"
+    ]
+  },
+  {
+    "code": "E320",
+    "name": "BHA",
+    "functional_class": "Antioxidant",
+    "category": "additive",
+    "pork_status": "SAFE (Synthetic)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Synthetic fat/oil antioxidant.",
+    "aliases": [
+      "bha",
+      "e320",
+      "ins320"
+    ]
+  },
+  {
+    "code": "E321",
+    "name": "BHT",
+    "functional_class": "Antioxidant",
+    "category": "additive",
+    "pork_status": "SAFE (Synthetic)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Synthetic fat/oil antioxidant.",
+    "aliases": [
+      "bht",
+      "e321",
+      "ins321"
+    ]
+  },
+  {
+    "code": "E322",
+    "name": "Lecithin (Soy/Sunflower)",
+    "functional_class": "Emulsifier",
+    "category": "additive",
+    "pork_status": "CAUTION (Usually Soy; Rarely Egg/Animal)",
+    "pork_level": "CAUTION",
+    "allergen": "SOY",
+    "notes": "Common coffee creamer emulsifier; mostly soy-derived, check halal mark.",
+    "aliases": [
+      "e322",
+      "ins322",
+      "lecithin",
+      "lecithins",
+      "soy lecithin",
+      "soya lecithin"
+    ]
+  },
+  {
+    "code": "E330",
+    "name": "Citric Acid",
+    "functional_class": "Acidity Regulator",
+    "category": "additive",
+    "pork_status": "SAFE (Fermentation/Plant)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Common acidulant in drinks, candy, and seasonings.",
+    "aliases": [
+      "citric acid",
+      "e330",
+      "ins330"
+    ]
+  },
+  {
+    "code": "E331",
+    "name": "Sodium Citrates",
+    "functional_class": "Acidity Regulator",
+    "category": "additive",
+    "pork_status": "SAFE (Synthetic/Plant)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Buffering salt and flavor stabilizer.",
+    "aliases": [
+      "e331",
+      "ins331",
+      "sodium citrate",
+      "trisodium citrate"
+    ]
+  },
+  {
+    "code": "E338",
+    "name": "Phosphoric Acid",
+    "functional_class": "Acidity Regulator",
+    "category": "additive",
+    "pork_status": "SAFE (Mineral)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Acidulant common in colas.",
+    "aliases": [
+      "e338",
+      "ins338",
+      "phosphoric acid"
+    ]
+  },
+  {
+    "code": "E340",
+    "name": "Potassium Phosphates",
+    "functional_class": "Stabilizer",
+    "category": "additive",
+    "pork_status": "SAFE (Mineral)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Common buffering stabilizer in instant coffee creamers.",
+    "aliases": [
+      "dipotassium phosphate",
+      "e340",
+      "e340ii",
+      "ins340",
+      "ins340ii",
+      "potassium phosphate"
+    ]
+  },
+  {
+    "code": "E407",
+    "name": "Carrageenan",
+    "functional_class": "Thickener",
+    "category": "additive",
+    "pork_status": "SAFE (Seaweed)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Red seaweed-derived gelling agent.",
+    "aliases": [
+      "carrageenan",
+      "e407",
+      "ins407"
+    ]
+  },
+  {
+    "code": "E412",
+    "name": "Guar Gum",
+    "functional_class": "Thickener",
+    "category": "additive",
+    "pork_status": "SAFE (Plant)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Plant seed thickener.",
+    "aliases": [
+      "e412",
+      "guar gum",
+      "ins412"
+    ]
+  },
+  {
+    "code": "E415",
+    "name": "Xanthan Gum",
+    "functional_class": "Thickener",
+    "category": "additive",
+    "pork_status": "SAFE (Fermentation)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Fermented polysaccharide stabilizer.",
+    "aliases": [
+      "e415",
+      "ins415",
+      "xanthan gum"
+    ]
+  },
+  {
+    "code": "E422",
+    "name": "Glycerol / Glycerin",
+    "functional_class": "Humectant",
+    "category": "additive",
+    "pork_status": "CAUTION (Plant or Animal/Pork Fat)",
+    "pork_level": "CAUTION",
+    "allergen": "None",
+    "notes": "Ambiguous origin: verify vegetable vs. porcine/animal fat source.",
+    "aliases": [
+      "e422",
+      "glycerin",
+      "glycerine",
+      "glycerol",
+      "ins422"
+    ]
+  },
+  {
+    "code": "E433",
+    "name": "Polysorbate 80",
+    "functional_class": "Emulsifier",
+    "category": "additive",
+    "pork_status": "CAUTION (Fatty Acid: Plant or Pork Fat)",
+    "pork_level": "CAUTION",
+    "allergen": "None",
+    "notes": "Oleic acid derivative; verify plant vs. animal fat origin.",
+    "aliases": [
+      "e433",
+      "ins433",
+      "polysorbate 80"
+    ]
+  },
+  {
+    "code": "E435",
+    "name": "Polysorbate 60",
+    "functional_class": "Emulsifier",
+    "category": "additive",
+    "pork_status": "CAUTION (Stearic Acid: Plant or Pork Fat)",
+    "pork_level": "CAUTION",
+    "allergen": "None",
+    "notes": "Verify plant vs. animal fat origin.",
+    "aliases": [
+      "e435",
+      "ins435",
+      "polysorbate 60"
+    ]
+  },
+  {
+    "code": "E440",
+    "name": "Pectin",
+    "functional_class": "Gelling Agent",
+    "category": "additive",
+    "pork_status": "SAFE (Plant/Fruit)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Fruit-derived gelling fiber.",
+    "aliases": [
+      "e440",
+      "ins440",
+      "pectin"
+    ]
+  },
+  {
+    "code": "E441",
+    "name": "Gelatin / Gelatine",
+    "functional_class": "Gelling Agent",
+    "category": "additive",
+    "pork_status": "HIGH RISK: Commonly Porcine-Derived",
+    "pork_level": "HIGH_RISK",
+    "allergen": "None",
+    "notes": "Frequently made from pork skin/bones unless certified Halal/bovine/fish.",
+    "aliases": [
+      "e441",
+      "gelatin",
+      "gelatine",
+      "ins441",
+      "porcine gelatin"
+    ]
+  },
+  {
+    "code": "E450",
+    "name": "Diphosphates",
+    "functional_class": "Stabilizer",
+    "category": "additive",
+    "pork_status": "SAFE (Mineral)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Leavening/buffering mineral salts.",
+    "aliases": [
+      "diphosphate",
+      "e450",
+      "ins450",
+      "sodium acid pyrophosphate"
+    ]
+  },
+  {
+    "code": "E451",
+    "name": "Triphosphates",
+    "functional_class": "Humectant/Stabilizer",
+    "category": "additive",
+    "pork_status": "SAFE (Mineral)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Moisture retainer used in noodles and processed foods.",
+    "aliases": [
+      "e451",
+      "e451i",
+      "ins451",
+      "ins451i",
+      "triphosphate"
+    ]
+  },
+  {
+    "code": "E452",
+    "name": "Polyphosphates",
+    "functional_class": "Stabilizer",
+    "category": "additive",
+    "pork_status": "SAFE (Mineral)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Mineral stabilizer/emulsifying salt.",
+    "aliases": [
+      "e452",
+      "e452i",
+      "ins452",
+      "ins452i",
+      "polyphosphate"
+    ]
+  },
+  {
+    "code": "E466",
+    "name": "Carboxymethyl Cellulose (CMC)",
+    "functional_class": "Thickener",
+    "category": "additive",
+    "pork_status": "SAFE (Plant Cellulose)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Plant-fiber thickener and stabilizer.",
+    "aliases": [
+      "carboxymethyl cellulose",
+      "e466",
+      "ins466"
+    ]
+  },
+  {
+    "code": "E471",
+    "name": "Mono- & Diglycerides of Fatty Acids",
+    "functional_class": "Emulsifier",
+    "category": "additive",
+    "pork_status": "CAUTION (Ambiguous: Vegetable or Pork/Animal Fat)",
+    "pork_level": "CAUTION",
+    "allergen": "None",
+    "notes": "Very common in coffee creamers, bread, and ice cream; verify plant/halal source.",
+    "aliases": [
+      "diglycerides",
+      "e471",
+      "ins471",
+      "mono and diglycerides",
+      "monoglycerides"
+    ]
+  },
+  {
+    "code": "E472a",
+    "name": "Acetic Acid Esters of E471",
+    "functional_class": "Emulsifier",
+    "category": "additive",
+    "pork_status": "CAUTION (Ambiguous: Vegetable or Pork/Animal Fat)",
+    "pork_level": "CAUTION",
+    "allergen": "None",
+    "notes": "Derived from E471; verify plant/halal origin.",
+    "aliases": [
+      "e472a",
+      "ins472a"
+    ]
+  },
+  {
+    "code": "E472b",
+    "name": "Lactic Acid Esters of E471",
+    "functional_class": "Emulsifier",
+    "category": "additive",
+    "pork_status": "CAUTION (Ambiguous: Vegetable or Pork/Animal Fat)",
+    "pork_level": "CAUTION",
+    "allergen": "None",
+    "notes": "Derived from E471; verify plant/halal origin.",
+    "aliases": [
+      "e472b",
+      "ins472b"
+    ]
+  },
+  {
+    "code": "E472e",
+    "name": "DATEM (Esters of E471)",
+    "functional_class": "Emulsifier",
+    "category": "additive",
+    "pork_status": "CAUTION (Ambiguous: Vegetable or Pork/Animal Fat)",
+    "pork_level": "CAUTION",
+    "allergen": "None",
+    "notes": "Common bakery/creamer emulsifier; verify plant/halal origin.",
+    "aliases": [
+      "datem",
+      "e472e",
+      "ins472e"
+    ]
+  },
+  {
+    "code": "E473",
+    "name": "Sucrose Esters of Fatty Acids",
+    "functional_class": "Emulsifier",
+    "category": "additive",
+    "pork_status": "CAUTION (Ambiguous: Vegetable or Pork/Animal Fat)",
+    "pork_level": "CAUTION",
+    "allergen": "None",
+    "notes": "Check whether fatty acids come from vegetable oil or animal fat.",
+    "aliases": [
+      "e473",
+      "ins473",
+      "sucrose esters"
+    ]
+  },
+  {
+    "code": "E476",
+    "name": "PGPR (Polyglycerol Polyricinoleate)",
+    "functional_class": "Emulsifier",
+    "category": "additive",
+    "pork_status": "CAUTION (Usually Castor Bean; Glycerol May Vary)",
+    "pork_level": "CAUTION",
+    "allergen": "None",
+    "notes": "Used in chocolate coatings; verify glycerol source.",
+    "aliases": [
+      "e476",
+      "ins476",
+      "pgpr"
+    ]
+  },
+  {
+    "code": "E481",
+    "name": "Sodium Stearoyl Lactylate (SSL)",
+    "functional_class": "Emulsifier",
+    "category": "additive",
+    "pork_status": "CAUTION (Ambiguous: Plant or Pork/Animal Fat)",
+    "pork_level": "CAUTION",
+    "allergen": "None",
+    "notes": "Common dough/coffee creamer stabilizer; check fatty acid source.",
+    "aliases": [
+      "e481",
+      "ins481",
+      "sodium stearoyl lactylate",
+      "stearoyl lactylate"
+    ]
+  },
+  {
+    "code": "E491",
+    "name": "Sorbitan Monostearate",
+    "functional_class": "Emulsifier",
+    "category": "additive",
+    "pork_status": "CAUTION (Ambiguous: Plant or Pork/Animal Fat)",
+    "pork_level": "CAUTION",
+    "allergen": "None",
+    "notes": "Verify stearic acid source (plant vs. animal).",
+    "aliases": [
+      "e491",
+      "ins491",
+      "sorbitan monostearate"
+    ]
+  },
+  {
+    "code": "E500",
+    "name": "Sodium Carbonates (Baking Soda)",
+    "functional_class": "Raising Agent",
+    "category": "additive",
+    "pork_status": "SAFE (Mineral)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Mineral leavening agent.",
+    "aliases": [
+      "baking soda",
+      "e500",
+      "e500ii",
+      "ins500",
+      "ins500ii",
+      "sodium bicarbonate"
+    ]
+  },
+  {
+    "code": "E501",
+    "name": "Potassium Carbonates",
+    "functional_class": "Acidity Regulator",
+    "category": "additive",
+    "pork_status": "SAFE (Mineral)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Mineral acidity regulator in noodles.",
+    "aliases": [
+      "e501",
+      "e501i",
+      "ins501",
+      "ins501i"
+    ]
+  },
+  {
+    "code": "E508",
+    "name": "Potassium Chloride",
+    "functional_class": "Thickener/Salt",
+    "category": "additive",
+    "pork_status": "SAFE (Mineral)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Mineral salt substitute and thickener.",
+    "aliases": [
+      "e508",
+      "ins508",
+      "potassium chloride"
+    ]
+  },
+  {
+    "code": "E542",
+    "name": "Edible Bone Phosphate",
+    "functional_class": "Anti-Caking Agent",
+    "category": "additive",
+    "pork_status": "HIGH RISK (Animal Bone-Derived)",
+    "pork_level": "HIGH_RISK",
+    "allergen": "None",
+    "notes": "Produced from steamed animal bones; verify non-porcine/halal.",
+    "aliases": [
+      "bone phosphate",
+      "e542",
+      "ins542"
+    ]
+  },
+  {
+    "code": "E551",
+    "name": "Silicon Dioxide",
+    "functional_class": "Anti-Caking Agent",
+    "category": "additive",
+    "pork_status": "SAFE (Mineral)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Prevents clumping in instant powders and seasonings.",
+    "aliases": [
+      "e551",
+      "ins551",
+      "silicon dioxide"
+    ]
+  },
+  {
+    "code": "E621",
+    "name": "Monosodium Glutamate (MSG)",
+    "functional_class": "Flavor Enhancer",
+    "category": "additive",
+    "pork_status": "SAFE (Fermentation)",
+    "pork_level": "SAFE",
+    "allergen": "None (MSG Caution)",
+    "notes": "Savory flavor enhancer produced via fermentation.",
+    "aliases": [
+      "e621",
+      "ins621",
+      "monosodium glutamate",
+      "msg"
+    ]
+  },
+  {
+    "code": "E627",
+    "name": "Disodium Guanylate",
+    "functional_class": "Flavor Enhancer",
+    "category": "additive",
+    "pork_status": "CAUTION (Yeast, Fish, or Meat/Pork-Derived)",
+    "pork_level": "CAUTION",
+    "allergen": "None",
+    "notes": "Common in instant noodles/chips; verify vegetarian/halal source.",
+    "aliases": [
+      "disodium guanylate",
+      "e627",
+      "guanylate",
+      "ins627"
+    ]
+  },
+  {
+    "code": "E631",
+    "name": "Disodium Inosinate",
+    "functional_class": "Flavor Enhancer",
+    "category": "additive",
+    "pork_status": "CAUTION (Often Meat/Pork/Fish-Derived)",
+    "pork_level": "CAUTION",
+    "allergen": "None",
+    "notes": "Frequently sourced from meat/fish; check Halal certification.",
+    "aliases": [
+      "disodium inosinate",
+      "e631",
+      "inosinate",
+      "ins631"
+    ]
+  },
+  {
+    "code": "E635",
+    "name": "Disodium 5'-Ribonucleotides",
+    "functional_class": "Flavor Enhancer",
+    "category": "additive",
+    "pork_status": "CAUTION (Mix of E627 + E631; Verify Source)",
+    "pork_level": "CAUTION",
+    "allergen": "None",
+    "notes": "Common savory enhancer; derived from yeast, fish, or meat.",
+    "aliases": [
+      "disodium ribonucleotides",
+      "e635",
+      "ins635",
+      "ribonucleotides"
+    ]
+  },
+  {
+    "code": "E904",
+    "name": "Shellac",
+    "functional_class": "Glazing Agent",
+    "category": "additive",
+    "pork_status": "CAUTION / Non-Vegetarian (Insect Resin)",
+    "pork_level": "CAUTION",
+    "allergen": "None",
+    "notes": "Resin secreted by lac insects used to coat candies.",
+    "aliases": [
+      "e904",
+      "ins904",
+      "shellac"
+    ]
+  },
+  {
+    "code": "E920",
+    "name": "L-Cysteine",
+    "functional_class": "Dough Conditioner",
+    "category": "additive",
+    "pork_status": "HIGH RISK (Often Hog Bristles/Feathers)",
+    "pork_level": "HIGH_RISK",
+    "allergen": "None",
+    "notes": "Check whether produced via microbial fermentation vs. animal source.",
+    "aliases": [
+      "cysteine",
+      "e920",
+      "ins920",
+      "l-cysteine"
+    ]
+  },
+  {
+    "code": "E950",
+    "name": "Acesulfame K",
+    "functional_class": "Sweetener",
+    "category": "additive",
+    "pork_status": "SAFE (Synthetic)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Calorie-free artificial sweetener.",
+    "aliases": [
+      "acesulfame",
+      "e950",
+      "ins950"
+    ]
+  },
+  {
+    "code": "E951",
+    "name": "Aspartame",
+    "functional_class": "Sweetener",
+    "category": "additive",
+    "pork_status": "SAFE (Synthetic)",
+    "pork_level": "SAFE",
+    "allergen": "None (PKU Warning)",
+    "notes": "Artificial sweetener; unsafe for phenylketonuria (PKU).",
+    "aliases": [
+      "aspartame",
+      "e951",
+      "ins951"
+    ]
+  },
+  {
+    "code": "E955",
+    "name": "Sucralose",
+    "functional_class": "Sweetener",
+    "category": "additive",
+    "pork_status": "SAFE (Synthetic)",
+    "pork_level": "SAFE",
+    "allergen": "None",
+    "notes": "Zero-calorie sweetener.",
+    "aliases": [
+      "e955",
+      "ins955",
+      "sucralose"
+    ]
+  },
+  {
+    "code": "PEPSIN",
+    "name": "Pepsin (Enzyme)",
+    "functional_class": "Enzyme",
+    "category": "pork_risk",
+    "pork_status": "HIGH RISK: Commonly Porcine Stomach Enzyme",
+    "pork_level": "HIGH_RISK",
+    "allergen": "None",
+    "notes": "Verify microbial/non-porcine source.",
+    "aliases": [
+      "pepsin"
+    ]
+  },
+  {
+    "code": "PORK_EXP",
+    "name": "Pork / Porcine Derivative",
+    "functional_class": "Animal Ingredient",
+    "category": "pork_risk",
+    "pork_status": "PROHIBITED: Explicit Pork Ingredient",
+    "pork_level": "HIGH_RISK",
+    "allergen": "None",
+    "notes": "Directly prohibited in Halal/Kosher diets.",
+    "aliases": [
+      "bacon",
+      "ham",
+      "lard",
+      "pepperoni",
+      "porcine",
+      "pork",
+      "pork fat",
+      "prosciutto"
+    ]
+  },
+  {
+    "code": "RENNET",
+    "name": "Rennet (Enzyme)",
+    "functional_class": "Enzyme",
+    "category": "pork_risk",
+    "pork_status": "CAUTION (Animal Stomach Enzyme unless Microbial)",
+    "pork_level": "CAUTION",
+    "allergen": "None",
+    "notes": "Used in cheese; check microbial vs. animal source.",
+    "aliases": [
+      "rennet"
+    ]
+  },
+  {
+    "code": "SHORTENING",
+    "name": "Animal Shortening / Tallow",
+    "functional_class": "Fat",
+    "category": "pork_risk",
+    "pork_status": "CAUTION (Verify Non-Porcine / Plant Shortening)",
+    "pork_level": "CAUTION",
+    "allergen": "None",
+    "notes": "Unspecified shortening or tallow may contain animal/pork fat.",
+    "aliases": [
+      "animal fat",
+      "animal oil",
+      "animal shortening",
+      "suet",
+      "tallow"
+    ]
+  }
+]
